@@ -82,12 +82,11 @@ Changez donc ces mots tôt, avant que le blog soit très connu, et corrigez les 
 
 * Chaque type a son propre mot : deux types ne peuvent pas avoir le même. La page affiche alors « Doublon d'URL dans les gestionnaires "post", "category". » (avec les types concernés) et rien n'est enregistré.
 * Un champ ne peut pas être vide. La page affiche « URL invalide pour le gestionnaire "post". » (avec le type concerné) et rien n'est enregistré.
-* Le plugin nettoie ce que vous écrivez : les espaces deviennent des tirets. Il garde les accents et la ponctuation, qui donnent des adresses peu pratiques : écrivez plutôt des lettres minuscules sans accent, des chiffres et des tirets.
+* Le plugin nettoie ce que vous écrivez : les espaces deviennent des tirets, les accents et la ponctuation sont retirés. `Rubrique été` devient par exemple `Rubrique-ete`. Les majuscules restent : écrivez plutôt en minuscules.
 
 ![Le message d'erreur en cas de doublon](img/erreur-doublon.png)
 
 ## Revenir aux adresses d'origine
 
-Cliquez sur « Réinitialiser ».
+Cliquez sur « Réinitialiser », puis confirmez.
 La page affiche « Les gestionnaires d'URL ont été restaurés avec succès. » et tous les champs retrouvent les mots d'origine.
-Il n'y a pas de demande de confirmation.
